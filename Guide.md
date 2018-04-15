@@ -9,11 +9,11 @@ Comma is considered the OR operator, and space is considered the AND operator.
 
 the previous examples can be seen here:
 
-[add pictures]
+![](https://github.com/2alin/tabFx/blob/master/screenshots/search-01.png) ![](https://github.com/2alin/tabFx/blob/master/screenshots/search-02.png) ![](https://github.com/2alin/tabFx/blob/master/screenshots/search-03.png)
 
 ## Auto mode:
 * By default, it will show all tabs similar to the active one, taking into consideration the beginning part of the url (domain, about:, file:, etc.), and for the ending, if the active tab has words like '$edit', '.pdf', '.png', etc, it will take those as consideration as well, otherwise it will ignore the url's end.
 * You can keep only one checked ('start' or 'end') to show tabs with same domain independent of the ending, or same file extension independent of the domain.
 * Play around with ending settings. Separators' are used to auto recognize words that start with those characters and either consider or ignore them in your tabs filter list. The same goes with 'keyword'. A useful example: If you type search in there, select 'keyword', unselect all separators, also unselect 'start' and 'end', you end up having access to all search tabs whichever active tab you are on!
 
-[add pictures]
+![](https://github.com/2alin/tabFx/blob/master/screenshots/auto-01.png) ![](https://github.com/2alin/tabFx/blob/master/screenshots/auto-02.png)
