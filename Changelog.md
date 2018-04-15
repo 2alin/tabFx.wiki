@@ -15,7 +15,7 @@
 
 * I decided to remove the 'ignores' auxiliary text field. The only purpose is to show if a selector or keyword was ignored, which meant: first, it was found in the active url, and second, it’s unchecked in the settings. Which would give you a hint that you could be more specific in the filter, once you select such selector/keyword. I think people trying to be more specific in the filter will easily go to the gear and try the options there. So, the field is not necessary and it's only using space.
 * Overall style improvement following Firefox's Photon Design suggestions.
-* Changed popup's height to fix instead of auto. The reason was due to the annoying flickering when the tab list updated.
+* Changed popup's height to a fix value instead of auto. The reason was due to the annoying flickering when the tab list updated.
 
 
 ## Version 0.2 (April 5, 2018)
