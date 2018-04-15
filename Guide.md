@@ -1,4 +1,6 @@
-tabFx features two modes that will allow you to find the tabs you want when you are handling many of them
+tabFx features two modes that will allow you to find the tabs you want when you are handling many of them.
+
+See it on action, here: https://youtu.be/o0TLDZKxJIU
 ## Search mode:
 It uses the words written in the search box to find tabs with urls or titles containing them. You can also use commas and spaces as logical operators. 
 Comma is considered the OR operator, and space is considered the AND operator.
