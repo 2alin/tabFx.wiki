@@ -1,4 +1,8 @@
 # History of changes
+## Version 1.1 (April 16, 2018)
+###New Features
+* Added close buttons to each tab in the list
+
 ## Version 1.0 (April 15, 2018)
 ### New Features
 * Implemented a new awesome **search** mode.
