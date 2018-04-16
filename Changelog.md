@@ -2,6 +2,8 @@
 ## Version 1.1 (April 16, 2018)
 ### New Features
 * Added close buttons to each tab in the list
+### Issues Closed
+* Fixed click over the current tab in the list [patch v1.1.3]
 
 ## Version 1.0 (April 15, 2018)
 ### New Features
