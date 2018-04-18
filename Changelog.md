@@ -1,7 +1,7 @@
 # History of changes
 ## Version 1.2 (April 17, 2018)
 ### Issues Closed
-* Fixed colour stuttering of list items when scrolling on Windows platform
+* Fixed colour stuttering of list items when scrolling, on Windows platform
 * Fixed tabs enumeration after closing items from the list 
 
 ## Version 1.1 (April 16, 2018)
